@@ -129,7 +129,7 @@ paths; none is redistributed.
 See [`CITATION.cff`](CITATION.cff). The 3D model and the volumetric report layer were first
 presented in: H. Kwon, M. Raza, O. F. Abdulmahmod, A. Habib, Y. H. Gu, M. A. Al-antari,
 "HSM-UNet: Ultra-Lightweight Topology-Aware 3D Medical Segmentation with Grounded
-Reporting," IEEE-EMBS BHI 2026.
+Reporting," IEEE-EMBS BHI 2026. [[OpenReview]](https://openreview.net/forum?id=eXm1DUJFOK)
 
 ## License and disclaimer
 
